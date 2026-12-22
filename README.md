@@ -5,6 +5,18 @@
 > Seoul National University of Science and Technology  
 > Prof. Hyuk-Yoon Kwon
 
+
+> [!TIP]
+> **Results at a glance** — Individual project, ITM 411 Database Management (SeoulTech, 2026)
+>
+> | System | nDCG@3 (avg) | Latency |
+> |---|---|---|
+> | BM25 (keyword) | 0.526 | 4.65 ms |
+> | Vector (FAISS) | **0.666** | 17.73 ms |
+> | Hybrid (BM25 + Vector + RRF) | 0.657 | 32.08 ms |
+>
+> Vector search led on average; hybrid was the only system to score perfectly (1.000) on the mixed keyword-and-context query. Details in [RESULTS.md](RESULTS.md).
+
 ---
 
 ## Overview
